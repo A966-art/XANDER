@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style> 
+body{
+    background-color: rgba(26, 230, 162, 0.719);
+    
+}
+header ul li a{
+    list-style: none;
+    text-decoration: none;
+
+}
+header ul li{
+    float: right;
+    padding: 70px;
+    margin-top: -150px;
+    font-family: ALGERIAN;
+    font-size: 30px;
+}
+header{
+    background-color: rgba(14, 13, 13, 0.671);
+}
+body {
+			font-family: Arial, sans-serif;
+			background-color: #f2f2f2;
+		}
+		
+		.container {
+			width: 80%;
+			margin: 40px auto;
+			background-color: #fff;
+			padding: 20px;
+			border: 1px solid #ddd;
+			box-shadow: 0 0 10px rgba(0,0,0,0.1);
+		}
+		
+		.form-group {
+			margin-bottom: 20px;
+		}
+		
+		.form-group label {
+			display: block;
+			margin-bottom: 10px;
+		}
+		
+		.form-group input, .form-group textarea {
+			width: 100%;
+			padding: 10px;
+			margin-bottom: 20px;
+			border: 1px solid #ccc;
+		}
+		
+		.form-group textarea {
+			height: 150px;
+		}
+		
+		.rating {
+			margin-bottom: 20px;
+		}
+		
+		.rating label:hover, .rating label:hover ~ label {
+			color: #ffcc00;
+		}
+		
+		.rating input[type="radio"]:checked ~ label {
+			color: #ffcc00;
+		}
+		
+		.button {
+			background-color: #4CAF50;
+			color: #fff;
+			padding: 10px 20px;
+			border: none;
+			border-radius: 5px;
+			cursor: pointer;
+		}
+		
+		.button:hover {
+			background-color: #3e8e41;
+		}
+		.rating input[type="radio"] {
+			display: none;
+		}
+		
+		.rating label {
+			color: #ccc;
+			font-size: 24px;
+			cursor: pointer;
+		}
+		
+	
+
+
+</style>
+<body>
+    <header>
+        <img src="Untitled.png" alt="image" style="border-radius: 50px;width: 30%; height: 250px;">
+        <ul>
+            <li> <a href="contacts.html"> CONTACTS</a></li>
+            <li> <a href="about.html">  ABOUT</a></li>
+            <li><a href="ST.html">HOME</a></li>
+        </ul>
+    </header> 
+    <main>
+        <div class="container">
+            <h2>Contact Form</h2>
+            <form>
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="number">Phone Number:</label>
+                    <input type="tel" id="number" name="number" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" required></textarea>
+			</div>
+			<div class="rating">
+				<h3>Rating:</h3>
+				<input type="radio" id="star5" name="rating" value="5" required><label for="star5">&#9733;</label>
+				<input type="radio" id="star4" name="rating" value="4"><label for="star4">&#9733;</label>
+				<input type="radio" id="star3" name="rating" value="3"><label for="star3">&#9733;</label>
+				<input type="radio" id="star2" name="rating" value="2"><label for="star2">&#9733;</label>
+                <input type="radio" id="star1" name="rating" value="1"><label for="star1">&#9733;</label>
+            </div>
+            <button class="button" type="submit">Submit</button>
+		</form>
+	</div>
+
+      
+    </main>   
+</body>
+</html>
